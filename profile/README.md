@@ -72,6 +72,16 @@
 
 연차별 개발 결과물은 매년 이 조직의 저장소로 공개하며, 공개되는 대로 여기에 목록을 정리합니다.
 
+### 2차년도 (2026) · 오케스트로 AGI
+
+| 저장소 | 내용 | 관련 성능지표 |
+|---|---|---|
+| [accelerator-partitioning](https://github.com/OKESTRO-AIResourcePooling/accelerator-partitioning) | AI반도체 시간·공간 분할: 논리 자원 단위(LSU) 환산과 오버커밋 할당, 우선순위 어드미션과 적응형 타임 슬라이스, NPU PE 블록 할당, SM 분할 Knee 추정과 공유 전략 선택 | 단일 AI 반도체 자원 활용률 |
+| [resource-reclaim](https://github.com/OKESTRO-AIResourcePooling/resource-reclaim) | 자원 해지 구간(T0~T4) 기록·분석과 빠른 해지 안전 점검, 원격 자원 풀 임대 회수 절차와 할당 상태 체크포인트 복원 | AI 반도체 자원 해지 시간 감소율 |
+| [resource-pool-manager](https://github.com/OKESTRO-AIResourcePooling/resource-pool-manager) | 노드 등록·하트비트 인벤토리, CPU·메모리·가속기·RDMA·NUMA·PCIe 근접성 가중 스케줄러, 다중 유닛 원자적 예약, 처리량 비례 디스패처와 Pool 활용률 시험 도구 | Pool 전체 자원 활용률 |
+| [placement-optimizer](https://github.com/OKESTRO-AIResourcePooling/placement-optimizer) | Kubernetes 다중 스케줄러의 자원할당 알고리즘(활용률 최대화, MILP 배치 최적화, 우선순위 선점), LLM 작업 배치 최적화, 이기종 마이그레이션·대피 계획과 알고리즘 시험 도구 | 자원할당 알고리즘 종류 |
+| [pool-telemetry-dashboard](https://github.com/OKESTRO-AIResourcePooling/pool-telemetry-dashboard) | 텔레메트리 시간 창 집계·상태 판정·알림, 노드 에이전트·수집기·실시간 대시보드와 반영 시간 시험 도구 | 실시간 자원 상태 시각화 |
+
 결과물은 **LGPL-3.0**을 바탕으로 공개하고, 네트워크 서비스로 활용하는 경우의 조건은 **AGPL-3.0**으로 보완하는 이중 라이선스 정책을 따릅니다. 유료 서비스로 활용하려면 별도로 협의해 주세요.
 
 ## 관련 조직
