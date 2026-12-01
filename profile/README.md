@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+  <img src="assets/logo.svg" width="88" alt="AI Resource Pooling 로고: 칩 모양 그릇에 가속기·메모리 자원 조각이 모여 있고, 한 조각이 빈자리를 남기고 빠져나가 작업에 할당되는 모습">
+</picture>
+
 # AI반도체 컴퓨팅 자원분해 및 자원풀링 기술 개발
 
 **AI Semiconductor Computing Resource Disaggregation and Pooling Technologies**
