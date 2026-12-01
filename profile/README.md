@@ -89,6 +89,7 @@
 ## 관련 조직
 
 - [OKESTRO-AICloudRecovery](https://github.com/OKESTRO-AICloudRecovery) — 클라우드 장애극복을 위한 AI 어시스턴트 기반 운영·관리 자동화 기술개발 (오케스트로 주관)
+- [OKESTRO-AICloudNative](https://github.com/OKESTRO-AICloudNative) — AI반도체 특화 클라우드 네이티브 SW 스택 및 모델 허브 기술 개발 (오케스트로 주관)
 
 ## 사사
 
